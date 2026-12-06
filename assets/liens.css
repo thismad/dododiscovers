@@ -102,7 +102,7 @@
 
 /* téléphone, tout sur un écran (demande de Mathis du 2026-12-06) : boutons réglés sur la hauteur de l'écran */
 @media (max-width: 1099px) {
-  .v5 { flex: none; gap: min(14px, 1.7svh); }
+  .v5 { flex: none; gap: min(24px, 2.8svh); }   /* écart agrandi (demande de Mathis du 2026-12-06 : « un peu d'espace entre les cards ») */
   .bouton { min-height: 0; padding: min(10px, 1.2svh) 14px min(10px, 1.2svh) 10px; grid-template-columns: min(66px, 8.2svh) 1fr; column-gap: 12px; }
   .bouton .rond { width: min(66px, 8.2svh); height: min(66px, 8.2svh); }
   .bouton .milieu { gap: min(4px, .5svh); }
