@@ -140,7 +140,7 @@ a { color: inherit; }
   .tete { flex: none; }
   .tete h1 { font-size: min(13.6vw, 6.6svh); }
   .tete p { margin-top: min(12px, 1.2svh); font-size: min(15.5px, 2.05svh); }
-  .tete h1 .tampon.titre { width: 1.62em; height: 1.62em; right: -0.12em; top: 0.72em; }
+  .tete h1 .tampon.titre { width: 1.5em; height: 1.5em; right: -0.12em; top: 1.86em; }   /* à droite du sous-titre : « de Maurice » prend toute la ligne */
   /* la scène est un conteneur de hauteur : le dodo se règle sur la place libre (cqh), 60 % visibles au-dessus des boutons */
   .scene { flex: 1 1 auto; min-height: 0; width: auto; margin: 0 -18px; container-type: size; }
   .scene .vol { position: absolute; left: -3%; width: min(80vw, 132cqh); bottom: calc(-0.4 * min(80vw, 132cqh)); }
